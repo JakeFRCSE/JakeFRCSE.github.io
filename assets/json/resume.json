@@ -13,10 +13,19 @@
   "work": [
     {
       "name": "MLAI@Yonsei",
+      "position": "M.S. Student",
+      "location": "Seoul, South Korea",
+      "startDate": "2027-03",
+      "endDate": "2029-02",
+      "summary": "Interpreting the neurons of LLMs for alignment",
+      "highlights": ["Advised by Prof. Kyungwoo Song"]
+    },
+    {
+      "name": "MLAI@Yonsei",
       "position": "Research Intern",
       "location": "Seoul, South Korea",
       "startDate": "2026-06",
-      "endDate": "Current",
+      "endDate": "2027-02",
       "summary": "Researching natural language descriptions of LLM internal activations",
       "highlights": ["Advised by Prof. Kyungwoo Song"]
     },
